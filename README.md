@@ -36,7 +36,3 @@ pnpm start
 - **Fastify** - Web server
 - **Vite** - Build tool and bundler
 - **@fastify/static** - Static file serving
-
-## License
-
-ISC
